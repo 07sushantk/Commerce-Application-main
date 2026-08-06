@@ -1,0 +1,99 @@
+.footer {
+  background: linear-gradient(90deg, #0e2e4a 0%, #1a3d5c 100%);
+  padding: 40px 40px 20px;
+  color: #cdd8e3;
+  margin-top: 40px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto 30px;
+}
+
+.footer-section h4 {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #fff;
+  margin-bottom: 16px;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 10px;
+  font-size: 13px;
+  color: #aabbc8;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.footer-section ul li:hover {
+  color: #fff;
+}
+
+.subscribe-box {
+  display: flex;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.subscribe-box input {
+  flex: 1;
+  padding: 10px 12px;
+  border: none;
+  outline: none;
+  font-size: 13px;
+  background: #1e4060;
+  color: #fff;
+}
+
+.subscribe-box input::placeholder {
+  color: #7a9ab5;
+}
+
+.subscribe-box button {
+  background: #2874f0;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.subscribe-box button:hover {
+  background: #1a5dc8;
+}
+
+.admin-link {
+  margin-top: 12px;
+  font-size: 13px;
+}
+
+.admin-link a {
+  color: #7ab3d4;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.admin-link a:hover {
+  color: #fff;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #1e4060;
+  padding-top: 16px;
+  font-size: 12px;
+  color: #5a7a90;
+}

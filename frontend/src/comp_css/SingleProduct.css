@@ -1,0 +1,139 @@
+.product-container {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 20px;
+  min-height: 80vh;
+}
+
+.product-details {
+  display: flex;
+  gap: 40px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  padding: 36px;
+}
+
+.product-details .img-box {
+  flex: 0 0 340px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  padding: 20px;
+  background: #fafafa;
+}
+
+.product-details .img-box img {
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+  object-fit: contain;
+}
+
+.product-details .info-box {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.product-details .info-box h1 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #222;
+}
+
+.product-details .info-box p {
+  font-size: 15px;
+  color: #666;
+}
+
+.product-details .info-box .price {
+  font-size: 28px;
+  font-weight: 700;
+  color: #2874f0;
+}
+
+.product-details .info-box .badge {
+  display: inline-block;
+  background: #e8f5e9;
+  color: #2e7d32;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+.counter-box {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.qty-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.qty-row button {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1.5px solid #2874f0;
+  background: #fff;
+  color: #2874f0;
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s, color 0.2s;
+}
+
+.qty-row button:hover {
+  background: #2874f0;
+  color: #fff;
+}
+
+.qty-row span {
+  font-size: 18px;
+  font-weight: 600;
+  min-width: 28px;
+  text-align: center;
+}
+
+.action-btns {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.action-btns button {
+  flex: 1;
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.action-btns .btn-cart {
+  background: #ff9f00;
+  color: #fff;
+}
+
+.action-btns .btn-buy {
+  background: #2874f0;
+  color: #fff;
+}
+
+.action-btns button:hover {
+  opacity: 0.88;
+}
