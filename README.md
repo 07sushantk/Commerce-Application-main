@@ -6,7 +6,7 @@ A modern **Full-Stack eCommerce Application** built with **Spring Boot**, **Spri
 
 ## 📂 Repository
 
-**GitHub:** [https://github.com/07sushantk/Commerce-Application-main](https://github.com/07sushantk/Commerce-Application-main)
+**GitHub:** [https://github.com/07sushantk/E-Commerce-Application](https://github.com/07sushantk/E-Commerce-Application)
 
 ---
 
@@ -245,6 +245,6 @@ This project is developed for educational and learning purposes. Feel free to ex
 
 # ⭐ Repository
 
-[https://github.com/07sushantk/Commerce-Application-main](https://github.com/07sushantk/Commerce-Application-main)
+[https://github.com/07sushantk/E-Commerce-Application](https://github.com/07sushantk/E-Commerce-Application)
 
 If you find this project useful, don't forget to ⭐ star the repository!
