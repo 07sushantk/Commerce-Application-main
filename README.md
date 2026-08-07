@@ -87,7 +87,7 @@ Install the following before running the project:
 Clone the repository:
 
 ```bash
-git clone https://github.com/07sushantk/Commerce-Application-main.git
+git clone https://github.com/07sushantk/E-Commerce-Application.git
 ```
 
 Navigate to the project:
