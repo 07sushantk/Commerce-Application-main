@@ -1,4 +1,4 @@
-# 🛒 Commerce Application
+# 🛒 E-Commerce Application
 
 A modern **Full-Stack eCommerce Application** built with **Spring Boot**, **Spring Security (JWT)**, **React.js**, and **MySQL**. This project provides a secure and scalable online shopping platform with role-based authentication, RESTful APIs, and an intuitive user interface.
 
